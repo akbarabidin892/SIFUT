@@ -1,3 +1,9 @@
+NAMA KELOMPOK 4 :
+Aji Putra         202343500513 
+Akbar Abidin      202343500525 
+Tantia Amenda     202343500514 
+Vandhica Putra N  202343579040 
+
 # SIFUT — Sistem Informasi Booking Lapangan Futsal (versi PHP murni)
 
 Aplikasi booking lapangan futsal: penyewa melihat slot kosong, memesan, mengunggah bukti transfer; pengelola memverifikasi pembayaran dan memantau laporan. Dibangun dengan **HTML + CSS + JS + PHP (tanpa framework)** dan **MySQL**, mengikuti dokumen rancangan Kelompok 4 RPL (bab 1–7: aktor, SRS, class diagram, state machine, alur B1–B9).
