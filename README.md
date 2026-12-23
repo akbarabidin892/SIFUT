@@ -1,5 +1,4 @@
-[
-](https://www.figma.com/design/fxYkyCIUvoZXrcjPGtWiyP/Untitled?node-id=1-3&t=K90JvH2TpynBrmb7-1)
+link figma :(https://www.figma.com/design/fxYkyCIUvoZXrcjPGtWiyP/Untitled?node-id=1-3&t=K90JvH2TpynBrmb7-1)
 NAMA KELOMPOK 4 :
 -Aji Putra         202343500513 
 -Akbar Abidin      202343500525 
